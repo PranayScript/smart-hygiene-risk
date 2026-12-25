@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "cli": { "analytics": false },
+  "projects": {
+    "inspect": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "index": "src/index.html",
+            "outputPath": "dist/inspect",
+            "tsConfig": "tsconfig.json",
+            "styles": ["src/style.css"]
+          },
+          "configurations": {
+            "production": { "outputHashing": "all" },
+            "development": { "optimization": false, "sourceMap": true }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": { "buildTarget": "inspect:build:development" }
+        }
+      }
+    }
+  }
+}

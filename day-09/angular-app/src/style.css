@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f3f6fb;
+  color: #132342;
+  font:
+    16px/1.45 system-ui,
+    sans-serif;
+  max-width: 1060px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+h1 {
+  letter-spacing: -1.2px;
+  margin-bottom: 4px;
+}
+h2 {
+  font-size: 20px;
+}
+small,
+p {
+  color: #526987;
+}
+main,
+section,
+dialog,
+article {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid #e1e6f1;
+  margin-bottom: 20px;
+}
+dialog {
+  margin: auto;
+  max-width: min(94%, 540px);
+}
+dialog::backdrop {
+  background: #10204755;
+}
+input,
+select,
+button,
+.btn {
+  font: inherit;
+  font-size: 15px;
+  border: 1px solid #d5ddec;
+  border-radius: 9px;
+  padding: 10px 14px;
+  color: inherit;
+  background: white;
+  max-width: 100%;
+  min-width: 0;
+}
+button,
+a {
+  cursor: pointer;
+}
+a {
+  color: #4d4ad5;
+  text-decoration: none;
+  font-weight: 650;
+}
+button:hover,
+a:hover {
+  background: #eef2ff;
+  color: #303090;
+}
+button:disabled {
+  opacity: 0.5;
+}
+.primary,
+.btn {
+  color: white;
+  background: #4f46d4;
+  border-color: #4f46d4;
+}
+button.primary:hover {
+  background: #3428b6;
+  color: white;
+}
+.row,
+form,
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+.stats article {
+  flex: 1;
+  min-width: 150px;
+  margin: 0;
+}
+.stats b {
+  display: block;
+  font-size: 25px;
+}
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  flex: 1;
+  min-width: 135px;
+}
+label input {
+  width: 100%;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+td,
+th {
+  border-bottom: 1px solid #edf0f8;
+  padding: 12px 10px;
+}
+th {
+  color: #556786;
+  font-size: 13px;
+  background: #f6f8ff;
+}
+td button {
+  margin: 2px;
+  font-size: 13px;
+  padding: 7px 10px;
+}
+[role="alert"] {
+  color: #aa2443;
+}
+.right {
+  margin-left: auto;
+}
+pre {
+  white-space: pre-wrap;
+}

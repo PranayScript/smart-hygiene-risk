@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Employee dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <h1>Employee dashboard</h1>
+    <p>Day 05 · JavaScript and REST</p>
+    <main>
+      <div class="row">
+        <input
+          aria-label="Search by name"
+          id="search"
+          placeholder="Search employees"
+        /><select aria-label="Department" id="dep"></select
+        ><select aria-label="Sort by" id="sort">
+          <option value="name">Name A–Z</option>
+          <option value="salary">Highest salary</option></select
+        ><button id="new" class="primary right">Add employee</button>
+      </div>
+      <p id="error" role="alert"></p>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Employee</th>
+              <th>Department</th>
+              <th>Monthly salary</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p id="count"></p>
+    </main>
+    <dialog>
+      <h2></h2>
+      <p id="details"></p>
+      <form>
+        <label>Name<input required maxlength="80" name="name" /></label
+        ><label
+          >Department<input required maxlength="80" name="department" /></label
+        ><label
+          >Salary (₹)<input
+            required
+            name="salary"
+            type="number"
+            min="0"
+            max="100000000" /></label
+        ><button class="primary">Save</button>
+      </form>
+      <p id="feedback" role="alert"></p>
+      <button id="close">Close</button>
+    </dialog>
+  </body>
+</html>

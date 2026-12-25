@@ -43,7 +43,9 @@ def metrics(y, probs):
 def train():
     records, quality = load()
     training, validation, test = split(records)
-    findings = explore(training.dropna(subset=["waste_level"]), ROOT / "ml/figures")
+    eda = training.copy()
+    eda[FEATURES] = training[FEATURES].fillna(training[FEATURES].median())
+    findings = explore(eda, ROOT / "ml/figures")
     candidates = {
         "Logistic regression": LogisticRegression(max_iter=1000),
         "Decision tree": DecisionTreeClassifier(

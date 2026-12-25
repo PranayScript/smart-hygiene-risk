@@ -16,3 +16,4 @@ coverage/
 .DS_Store
 *.tsbuildinfo
 *.local.json
+!day-10/final-project/database/demo.sqlite3

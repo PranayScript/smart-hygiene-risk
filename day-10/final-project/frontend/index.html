@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart Hygiene Risk Prediction System | SiteSense</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <aside>
+      <a class="brand" href="#overview"
+        ><img src="/logo.svg" alt="" width="37" />SiteSense</a
+      >
+      <nav aria-label="Main navigation"></nav>
+      <div class="side-bottom">
+        <a href="/docs" target="_blank" rel="noopener" id="api"
+          >API reference ↗</a
+        >
+        <div class="model-state">
+          <span class="signal"></span>
+          <div>
+            <b id="status">Connecting</b><small>Logistic regression</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <div class="crumb">
+          Workspace <span>/</span> <b id="page">Overview</b>
+        </div>
+        <div class="controls">
+          <span class="calendar" id="date"></span
+          ><button class="primary" data-action="new" disabled>
+            New assessment
+          </button>
+        </div>
+      </header>
+      <div class="content" id="content" aria-live="polite">
+        <p>Loading facility inspections…</p>
+      </div>
+      <footer>
+        Smart Hygiene Risk Prediction System <span>•</span> Synthetic data for
+        demonstration
+      </footer>
+    </main>
+    <dialog aria-labelledby="dialog-title"><div id="panel"></div></dialog>
+    <noscript>Enable JavaScript to explore the dashboard.</noscript>
+  </body>
+</html>

@@ -1,0 +1,721 @@
+facility_id,name,location,type,inspection_date,cleanliness_score,odor_score,waste_level,complaints,footfall,hours_since_cleaning,water_availability,audit_failed
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-10,7.2,1.2,32.0,0,476.0,6.9,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-10,8.2,3.8,41.0,1,418.0,9.0,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-10,6.8,1.4,24.0,0,363.0,7.8,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-10,7.2,3.4,26.0,1,189.0,10.8,1,0
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-10,6.2,2.5,0.0,0,37.0,0.5,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-10,5.4,4.4,66.0,0,351.0,10.1,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-10,6.4,3.0,39.0,2,650.0,3.6,1,1
+FC-108,West End Health Centre,West End,Health Centre,2026-12-10,6.6,5.0,46.0,3,681.0,2.6,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-10,4.6,2.4,51.0,0,317.0,0.5,1,0
+FC-110,West End Market,West End,Market,2026-12-10,6.7,4.5,56.0,1,219.0,5.8,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-10,6.9,5.1,63.0,1,442.0,5.9,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-10,6.3,4.4,39.0,5,454.0,6.3,1,0
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-10,8.3,4.1,40.0,2,278.0,4.6,0,0
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-10,8.0,0.4,39.0,0,267.0,4.0,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-10,7.9,1.4,45.0,2,423.0,3.2,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-10,6.0,5.6,74.0,2,321.0,13.2,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-10,5.8,3.2,42.0,2,488.0,16.8,1,1
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-10,7.4,1.3,34.0,0,20.0,0.5,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-10,4.8,4.4,61.0,1,358.0,9.9,1,1
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-10,7.3,3.3,49.0,0,396.0,5.3,0,0
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-10,9.7,2.0,21.0,1,383.0,2.1,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-10,4.6,5.2,46.0,2,501.0,12.3,1,1
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-10,7.0,2.7,50.0,1,362.0,3.3,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-10,5.5,3.0,55.0,0,331.0,10.7,1,1
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-10,5.6,2.9,47.0,2,442.0,8.1,1,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-10,6.0,2.9,60.0,3,444.0,11.2,1,1
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-10,4.6,3.5,62.0,1,272.0,5.4,1,1
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-10,6.0,3.1,49.0,4,281.0,6.0,1,1
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-10,7.9,2.2,37.0,1,411.0,8.6,1,0
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-10,5.4,4.8,78.0,3,406.0,10.0,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-10,8.0,4.4,11.0,0,179.0,0.5,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-10,7.0,1.7,37.0,0,425.0,8.6,1,0
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-10,8.2,0.3,33.0,0,36.0,2.1,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-10,9.5,2.6,4.0,0,310.0,3.0,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-10,3.0,3.1,83.0,2,333.0,9.7,1,1
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-10,6.5,4.8,63.0,3,441.0,12.2,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-10,7.9,3.3,10.0,0,517.0,8.4,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-10,6.5,4.3,51.0,0,145.0,2.0,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-10,5.7,1.5,42.0,1,445.0,0.5,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-10,9.0,2.0,34.0,0,88.0,2.0,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-10,5.3,5.0,84.0,2,347.0,11.8,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-10,5.4,3.5,51.0,5,99.0,14.3,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-10,6.4,4.8,70.0,2,352.0,11.1,1,1
+FC-144,Central Health Centre,Central,Health Centre,2026-12-10,5.5,8.3,63.0,2,375.0,8.3,1,1
+FC-145,Central Public Library,Central,Public Library,2026-12-10,7.7,2.4,59.0,1,808.0,2.8,1,0
+FC-146,Central Market,Central,Market,2026-12-10,8.5,2.2,0.0,1,256.0,8.5,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-10,5.8,4.3,45.0,4,628.0,11.4,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-10,6.6,5.5,37.0,2,543.0,6.8,1,1
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-11,7.5,3.1,65.0,0,310.0,9.1,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-11,5.5,2.5,38.0,3,521.0,6.4,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-11,9.2,5.1,46.0,1,452.0,8.3,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-11,8.8,2.8,47.0,1,327.0,11.3,1,0
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-11,7.4,1.9,43.0,0,125.0,0.5,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-11,4.3,5.0,17.0,3,802.0,14.8,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-11,5.2,3.3,64.0,2,709.0,10.4,1,1
+FC-108,West End Health Centre,West End,Health Centre,2026-12-11,7.7,4.0,41.0,3,352.0,9.1,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-11,9.6,3.0,55.0,2,756.0,9.8,1,0
+FC-110,West End Market,West End,Market,2026-12-11,9.3,2.2,37.0,1,62.0,2.6,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-11,7.9,0.7,21.0,1,382.0,5.2,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-11,9.5,1.6,28.0,1,254.0,0.6,1,0
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-11,6.9,2.2,52.0,1,172.0,9.0,1,0
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-11,6.5,6.1,97.0,3,585.0,10.5,1,1
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-11,6.9,4.1,61.0,1,565.0,7.7,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-11,3.7,6.7,64.0,8,1035.0,11.1,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-11,8.7,1.8,57.0,0,610.0,9.1,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-11,6.0,2.2,66.0,0,553.0,7.9,1,1
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-11,7.4,2.3,29.0,0,246.0,2.4,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-11,3.3,4.7,46.0,3,338.0,8.6,1,1
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-11,7.3,1.9,52.0,2,354.0,9.9,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-11,6.0,3.1,63.0,2,395.0,16.5,1,1
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-11,8.0,2.3,35.0,2,368.0,3.0,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-11,8.4,3.6,5.0,0,457.0,1.0,1,0
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-11,6.9,4.0,80.0,3,334.0,17.3,1,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-11,7.6,0.6,56.0,5,331.0,10.1,1,0
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-11,7.6,0.8,41.0,0,483.0,5.9,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-11,8.4,5.1,56.0,2,540.0,13.3,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-11,6.4,7.0,39.0,5,539.0,6.5,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-11,6.9,2.5,25.0,0,246.0,0.5,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-11,8.6,3.3,3.0,1,20.0,8.7,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-11,8.0,1.9,35.0,2,522.0,9.9,1,0
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-11,8.0,0.0,4.0,0,497.0,3.4,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-11,8.4,1.6,34.0,0,622.0,0.5,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-11,7.2,4.2,61.0,1,314.0,11.8,1,1
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-11,4.2,6.1,79.0,6,309.0,13.5,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-11,8.3,1.5,22.0,1,414.0,7.9,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-11,7.2,2.9,42.0,1,324.0,5.4,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-11,8.6,0.6,0.0,1,93.0,4.8,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-11,8.6,0.0,54.0,0,326.0,0.5,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-11,5.8,1.8,52.0,4,553.0,4.6,0,1
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-11,8.6,2.8,58.0,2,165.0,8.7,1,0
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-11,8.4,0.3,45.0,0,68.0,4.9,0,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-11,3.7,7.8,64.0,5,853.0,17.2,0,1
+FC-145,Central Public Library,Central,Public Library,2026-12-11,6.4,3.5,40.0,1,488.0,11.4,1,0
+FC-146,Central Market,Central,Market,2026-12-11,7.5,3.1,58.0,1,322.0,8.1,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-11,8.8,2.7,33.0,0,145.0,7.3,1,0
+FC-148,Central Community Park,Central,Community Park,2026-12-11,5.0,1.6,64.0,7,498.0,7.1,1,1
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-12,6.8,2.5,19.0,0,77.0,6.3,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-12,6.1,6.9,72.0,1,278.0,7.2,0,1
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-12,8.1,1.5,14.0,1,423.0,2.5,0,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-12,7.6,0.2,31.0,2,42.0,6.1,1,0
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-12,10.0,0.0,2.0,1,472.0,6.0,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-12,7.4,1.0,60.0,1,643.0,8.9,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-12,5.5,3.0,50.0,1,464.0,7.1,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-12,6.1,0.9,40.0,0,89.0,10.2,0,0
+FC-109,West End Public Library,West End,Public Library,2026-12-12,8.2,0.6,83.0,1,336.0,0.5,1,0
+FC-110,West End Market,West End,Market,2026-12-12,8.9,3.1,13.0,0,337.0,3.4,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-12,10.0,1.4,30.0,0,28.0,4.8,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-12,6.0,6.1,38.0,2,695.0,12.2,1,1
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-12,7.1,3.7,65.0,2,688.0,7.8,0,1
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-12,8.2,0.8,33.0,0,456.0,5.6,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-12,5.6,5.3,38.0,2,592.0,5.1,1,1
+FC-116,Riverside Market,Riverside,Market,2026-12-12,8.4,5.1,62.0,3,261.0,10.3,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-12,5.7,2.1,33.0,2,261.0,9.4,1,1
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-12,7.7,0.9,36.0,0,108.0,0.5,0,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-12,6.8,3.7,47.0,1,475.0,10.8,1,1
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-12,6.0,3.2,70.0,4,429.0,9.6,1,1
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-12,5.4,3.6,26.0,1,279.0,0.6,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-12,7.0,1.3,48.0,0,638.0,1.4,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-12,4.8,1.6,86.0,2,389.0,3.8,1,1
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-12,7.0,5.0,13.0,3,547.0,7.5,1,0
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-12,5.7,0.7,25.0,1,216.0,9.1,1,0
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-12,7.1,4.9,56.0,3,487.0,8.7,1,0
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-12,8.9,2.9,26.0,0,699.0,0.8,0,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-12,10.0,3.1,56.0,0,426.0,3.9,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-12,6.3,4.0,61.0,2,429.0,17.0,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-12,6.6,0.9,23.0,7,460.0,12.9,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-12,7.9,3.6,38.0,2,505.0,4.2,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-12,6.4,3.7,37.0,0,385.0,15.3,1,0
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-12,7.3,2.3,73.0,0,513.0,4.8,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-12,7.0,1.3,22.0,1,109.0,9.6,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-12,7.4,4.6,79.0,6,363.0,9.1,1,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-12,5.6,5.3,70.0,2,389.0,11.9,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-12,6.2,1.7,34.0,0,442.0,3.5,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-12,6.1,3.7,25.0,1,504.0,4.4,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-12,7.1,2.8,35.0,4,505.0,4.7,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-12,9.0,3.1,55.0,2,489.0,13.1,1,1
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-12,4.7,3.8,46.0,1,54.0,5.1,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-12,4.4,3.9,49.0,1,410.0,9.4,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-12,7.6,1.7,55.0,1,204.0,7.4,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-12,5.1,4.8,48.0,6,322.0,18.4,1,1
+FC-145,Central Public Library,Central,Public Library,2026-12-12,7.7,2.8,28.0,0,207.0,2.4,1,0
+FC-146,Central Market,Central,Market,2026-12-12,9.0,4.8,41.0,3,542.0,11.1,1,1
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-12,6.4,3.0,49.0,2,260.0,5.9,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-12,6.7,3.5,45.0,2,627.0,12.3,1,1
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-13,6.2,0.3,37.0,0,198.0,1.2,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-13,8.2,0.0,0.0,0,48.0,0.5,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-13,4.8,4.0,81.0,0,298.0,8.7,1,1
+FC-104,Lakeview Market,Lakeview,Market,2026-12-13,8.3,1.3,56.0,1,448.0,6.5,0,0
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-13,10.0,1.3,7.0,0,205.0,2.1,0,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-13,8.2,2.2,59.0,1,639.0,3.6,1,0
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-13,8.7,1.3,8.0,0,356.0,0.5,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-13,8.7,1.3,35.0,1,186.0,3.6,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-13,6.9,0.7,51.0,1,550.0,3.0,1,0
+FC-110,West End Market,West End,Market,2026-12-13,10.0,0.0,34.0,0,216.0,2.6,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-13,7.6,2.9,60.0,1,408.0,5.4,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-13,8.3,4.5,57.0,1,464.0,11.7,1,0
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-13,7.8,1.9,46.0,0,555.0,0.5,1,0
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-13,10.0,3.3,17.0,0,280.0,2.5,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-13,5.7,1.7,2.0,0,419.0,4.1,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-13,9.6,3.4,13.0,1,285.0,1.4,1,0
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-13,6.7,3.2,43.0,2,756.0,7.6,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-13,9.4,0.6,58.0,1,453.0,0.5,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-13,9.7,1.9,45.0,0,178.0,8.6,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-13,9.2,3.9,66.0,1,330.0,5.7,1,1
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-13,6.0,4.4,49.0,1,266.0,5.8,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-13,6.3,1.1,17.0,0,446.0,5.8,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-13,9.2,2.6,32.0,0,250.0,0.5,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-13,7.4,6.8,48.0,3,530.0,8.9,1,1
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-13,6.0,3.9,85.0,4,744.0,8.1,0,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-13,7.6,1.0,24.0,2,207.0,5.5,1,0
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-13,9.1,0.0,0.0,1,285.0,0.5,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-13,6.0,1.1,0.0,0,296.0,3.1,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-13,6.0,2.5,6.0,2,412.0,7.4,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-13,6.8,1.6,43.0,4,265.0,5.3,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-13,5.3,0.8,13.0,1,211.0,10.8,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-13,6.6,4.2,11.0,0,650.0,8.7,1,0
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-13,9.1,1.9,0.0,0,198.0,0.5,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-13,7.3,3.4,28.0,0,20.0,3.6,0,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-13,5.6,3.3,47.0,1,354.0,4.9,1,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-13,9.2,0.3,14.0,0,534.0,5.0,1,0
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-13,5.4,3.0,44.0,3,264.0,9.0,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-13,7.7,2.9,62.0,2,383.0,8.8,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-13,9.5,0.9,18.0,1,441.0,6.0,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-13,10.0,2.4,19.0,1,358.0,0.6,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-13,8.3,1.8,29.0,1,280.0,10.7,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-13,6.0,4.6,65.0,1,712.0,11.0,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-13,10.0,1.0,48.0,0,227.0,2.2,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-13,7.5,3.2,42.0,3,703.0,4.7,0,1
+FC-145,Central Public Library,Central,Public Library,2026-12-13,9.0,3.6,24.0,0,201.0,6.7,1,0
+FC-146,Central Market,Central,Market,2026-12-13,6.4,0.6,14.0,0,181.0,1.9,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-13,4.0,5.3,48.0,5,499.0,11.6,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-13,6.2,0.8,51.0,0,318.0,4.5,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-14,8.5,0.2,14.0,0,75.0,4.2,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-14,6.6,0.0,35.0,1,156.0,5.4,0,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-14,7.2,3.2,39.0,0,145.0,3.9,1,1
+FC-104,Lakeview Market,Lakeview,Market,2026-12-14,6.2,3.9,43.0,4,702.0,4.3,1,0
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-14,10.0,1.6,37.0,1,357.0,4.2,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-14,7.8,3.0,59.0,1,608.0,1.5,1,0
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-14,7.5,1.6,47.0,3,420.0,3.3,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-14,9.1,1.0,53.0,0,125.0,5.2,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-14,7.5,3.4,60.0,0,386.0,4.1,1,0
+FC-110,West End Market,West End,Market,2026-12-14,7.5,0.1,19.0,0,287.0,3.9,0,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-14,4.5,3.4,64.0,0,286.0,10.1,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-14,6.2,3.1,40.0,3,408.0,11.2,1,0
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-14,7.2,5.6,57.0,1,641.0,8.0,1,1
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-14,9.4,2.3,21.0,0,545.0,6.1,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-14,7.3,0.1,10.0,0,222.0,0.5,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-14,8.0,4.3,47.0,1,508.0,10.8,1,0
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-14,7.7,3.1,49.0,2,265.0,11.2,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-14,7.5,0.5,23.0,0,459.0,3.2,0,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-14,10.0,3.3,4.0,0,315.0,6.3,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-14,8.0,3.7,34.0,1,496.0,3.3,1,1
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-14,8.8,4.2,30.0,3,857.0,4.7,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-14,3.9,4.0,17.0,2,453.0,5.6,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-14,9.6,2.1,54.0,4,211.0,5.3,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-14,7.0,2.2,11.0,0,581.0,0.5,0,0
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-14,7.5,1.7,34.0,0,300.0,5.5,1,0
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-14,10.0,3.5,39.0,1,82.0,6.9,1,0
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-14,7.9,0.9,3.0,0,434.0,10.3,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-14,5.8,0.8,17.0,0,357.0,0.5,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-14,10.0,0.5,18.0,0,57.0,6.1,1,0
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-14,7.9,0.6,24.0,0,317.0,0.5,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-14,5.3,2.3,34.0,1,199.0,0.5,0,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-14,6.5,4.5,97.0,2,429.0,12.3,1,0
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-14,9.3,2.8,24.0,0,237.0,4.0,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-14,7.1,1.5,31.0,0,336.0,1.8,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-14,8.1,3.2,67.0,1,345.0,8.4,1,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-14,4.4,5.6,36.0,4,424.0,8.8,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-14,7.1,2.6,24.0,0,126.0,5.7,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-14,8.7,2.1,20.0,0,20.0,9.9,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-14,10.0,3.0,22.0,0,20.0,0.5,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-14,9.5,1.0,10.0,0,463.0,0.5,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-14,5.9,6.3,78.0,2,444.0,12.0,1,1
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-14,6.8,5.0,77.0,3,526.0,11.8,1,0
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-14,6.9,3.7,40.0,1,563.0,10.7,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-14,9.4,2.4,12.0,0,285.0,1.4,1,0
+FC-145,Central Public Library,Central,Public Library,2026-12-14,8.4,1.8,25.0,0,235.0,8.7,1,0
+FC-146,Central Market,Central,Market,2026-12-14,7.4,0.8,35.0,1,214.0,6.4,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-14,8.8,0.8,9.0,0,256.0,2.2,1,0
+FC-148,Central Community Park,Central,Community Park,2026-12-14,6.8,3.1,62.0,3,215.0,1.6,1,1
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-15,8.2,2.3,46.0,1,362.0,2.9,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-15,8.6,2.8,1.0,0,281.0,1.5,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-15,7.2,2.1,54.0,1,475.0,6.9,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-15,6.4,4.8,40.0,2,635.0,9.9,1,0
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-15,9.6,1.5,0.0,0,305.0,3.2,0,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-15,4.8,1.6,45.0,2,259.0,3.0,1,0
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-15,6.5,2.9,31.0,0,83.0,10.7,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-15,9.4,1.1,20.0,1,259.0,5.3,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-15,8.4,1.8,46.0,0,319.0,2.1,1,0
+FC-110,West End Market,West End,Market,2026-12-15,8.8,0.3,6.0,0,57.0,3.0,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-15,5.0,1.7,32.0,2,437.0,5.7,1,1
+FC-112,West End Community Park,West End,Community Park,2026-12-15,8.4,3.8,18.0,4,386.0,10.1,1,0
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-15,7.9,1.6,33.0,0,376.0,2.8,1,0
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-15,7.6,2.2,31.0,0,393.0,3.1,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-15,6.7,2.7,42.0,0,369.0,2.4,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-15,5.3,4.2,99.0,1,327.0,12.0,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-15,4.9,3.4,89.0,6,391.0,10.1,1,1
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-15,10.0,1.8,25.0,5,419.0,3.8,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-15,9.8,0.0,19.0,0,296.0,4.3,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-15,10.0,3.3,42.0,0,521.0,5.9,1,0
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-15,7.6,1.9,42.0,2,300.0,5.5,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-15,8.0,2.1,66.0,3,505.0,10.0,1,1
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-15,6.0,2.7,74.0,4,587.0,12.6,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-15,10.0,2.0,31.0,1,308.0,10.4,1,0
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-15,6.7,2.5,54.0,7,578.0,6.2,1,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-15,7.1,3.9,14.0,0,272.0,9.0,1,0
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-15,7.7,2.2,29.0,1,166.0,5.3,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-15,4.1,3.1,60.0,2,447.0,11.5,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-15,7.2,4.8,62.0,5,363.0,14.1,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-15,6.8,3.1,38.0,0,223.0,7.7,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-15,8.5,2.5,26.0,2,20.0,1.6,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-15,3.5,4.0,59.0,5,122.0,14.3,1,1
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-15,5.7,3.9,50.0,1,70.0,14.1,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-15,10.0,0.0,42.0,0,313.0,3.8,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-15,9.3,2.5,40.0,3,767.0,6.7,0,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-15,10.0,3.9,52.0,2,378.0,7.6,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-15,8.9,0.3,0.0,0,184.0,0.5,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-15,6.5,4.5,56.0,3,545.0,7.1,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-15,4.8,6.7,28.0,1,363.0,11.4,1,1
+FC-140,Oakwood Market,Oakwood,Market,2026-12-15,8.8,0.0,16.0,1,258.0,7.0,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-15,5.4,4.4,37.0,2,260.0,7.6,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-15,6.2,5.4,78.0,0,158.0,8.7,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-15,5.3,6.5,50.0,4,285.0,15.1,1,1
+FC-144,Central Health Centre,Central,Health Centre,2026-12-15,8.9,1.9,47.0,1,480.0,8.0,1,0
+FC-145,Central Public Library,Central,Public Library,2026-12-15,7.7,1.7,35.0,0,484.0,1.4,1,0
+FC-146,Central Market,Central,Market,2026-12-15,7.1,1.5,47.0,1,380.0,0.5,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-15,6.7,3.2,20.0,6,386.0,7.4,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-15,5.6,1.9,65.0,1,95.0,6.9,0,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-16,10.0,0.6,54.0,2,522.0,12.0,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-16,8.4,2.7,36.0,1,380.0,4.7,0,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-16,8.1,3.3,15.0,2,602.0,1.2,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-16,1.7,5.9,53.0,9,638.0,13.9,1,1
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-16,7.5,2.4,24.0,1,404.0,5.5,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-16,9.2,0.7,40.0,0,429.0,2.6,1,0
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-16,7.3,3.4,53.0,1,461.0,8.6,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-16,8.3,2.0,25.0,1,305.0,5.9,1,1
+FC-109,West End Public Library,West End,Public Library,2026-12-16,10.0,1.0,12.0,0,172.0,0.5,1,0
+FC-110,West End Market,West End,Market,2026-12-16,5.3,2.2,61.0,0,267.0,2.0,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-16,7.6,0.6,30.0,0,272.0,0.5,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-16,5.4,6.7,50.0,3,437.0,11.9,1,1
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-16,8.9,0.0,51.0,3,277.0,13.2,1,0
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-16,7.2,0.4,43.0,0,578.0,3.1,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-16,5.3,3.8,39.0,2,480.0,2.8,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-16,4.4,4.2,85.0,1,398.0,17.3,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-16,4.9,3.4,38.0,4,392.0,7.0,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-16,7.4,3.7,26.0,1,374.0,4.5,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-16,4.1,4.9,43.0,2,243.0,5.2,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-16,7.5,3.0,29.0,1,436.0,3.4,1,1
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-16,5.0,3.2,87.0,2,377.0,14.1,1,1
+FC-122,Northgate Market,Northgate,Market,2026-12-16,5.5,6.6,78.0,4,616.0,11.5,1,1
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-16,5.4,4.1,43.0,0,198.0,0.5,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-16,6.8,4.9,27.0,2,483.0,2.2,1,0
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-16,7.0,3.8,40.0,3,419.0,10.2,1,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-16,9.0,2.8,9.0,0,73.0,8.1,1,0
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-16,8.6,2.0,39.0,0,487.0,9.2,1,1
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-16,7.5,0.6,56.0,3,388.0,3.2,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-16,6.5,4.7,71.0,2,668.0,6.7,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-16,7.5,3.9,58.0,1,499.0,10.8,1,1
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-16,8.2,2.7,3.0,4,36.0,4.9,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-16,7.1,3.7,33.0,2,359.0,6.6,1,0
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-16,7.0,0.5,34.0,0,243.0,8.1,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-16,9.7,1.6,30.0,0,158.0,3.9,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-16,7.1,4.7,60.0,6,568.0,7.6,1,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-16,7.5,2.1,70.0,2,383.0,14.2,1,0
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-16,7.0,2.1,36.0,1,295.0,3.5,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-16,8.0,3.1,42.0,3,331.0,3.0,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-16,7.9,2.9,49.0,1,321.0,6.1,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-16,6.9,4.3,36.0,1,471.0,2.9,1,1
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-16,5.1,4.7,39.0,6,405.0,10.4,1,1
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-16,5.0,2.5,53.0,3,317.0,7.0,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-16,6.7,2.0,55.0,2,678.0,6.0,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-16,5.7,5.8,59.0,4,404.0,12.4,1,1
+FC-145,Central Public Library,Central,Public Library,2026-12-16,5.7,3.8,10.0,2,474.0,2.1,1,1
+FC-146,Central Market,Central,Market,2026-12-16,9.7,2.4,43.0,2,460.0,13.0,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-16,8.3,2.0,32.0,2,412.0,5.7,0,0
+FC-148,Central Community Park,Central,Community Park,2026-12-16,8.2,4.2,23.0,1,375.0,6.8,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-17,10.0,1.9,32.0,0,235.0,1.9,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-17,6.1,3.8,70.0,1,191.0,12.0,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-17,10.0,1.1,14.0,0,449.0,0.6,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-17,5.4,2.4,21.0,6,366.0,12.0,1,1
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-17,7.1,2.1,17.0,1,243.0,7.3,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-17,4.7,6.7,78.0,5,618.0,9.6,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-17,4.7,6.2,80.0,3,281.0,7.3,1,1
+FC-108,West End Health Centre,West End,Health Centre,2026-12-17,6.6,5.5,20.0,2,165.0,6.9,0,0
+FC-109,West End Public Library,West End,Public Library,2026-12-17,5.0,1.5,32.0,0,444.0,3.0,1,0
+FC-110,West End Market,West End,Market,2026-12-17,7.7,3.4,18.0,0,306.0,3.4,0,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-17,6.6,2.3,47.0,1,511.0,0.5,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-17,6.2,6.0,51.0,5,463.0,11.8,1,1
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-17,8.6,3.9,43.0,3,794.0,11.3,1,1
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-17,10.0,0.0,17.0,0,89.0,8.6,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-17,7.9,0.4,42.0,1,87.0,3.9,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-17,5.0,7.3,95.0,4,800.0,17.9,0,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-17,5.2,2.5,60.0,2,104.0,8.1,1,1
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-17,9.2,0.0,14.0,0,141.0,0.5,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-17,5.2,5.3,49.0,1,633.0,4.7,1,1
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-17,5.8,3.4,54.0,4,491.0,11.0,1,1
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-17,8.6,1.8,67.0,0,219.0,5.4,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-17,5.7,2.5,80.0,2,349.0,12.1,1,1
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-17,7.0,1.4,33.0,2,298.0,8.0,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-17,4.8,3.4,67.0,1,546.0,14.9,1,1
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-17,9.8,0.8,4.0,2,114.0,9.6,1,0
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-17,7.8,2.6,27.0,1,290.0,6.5,1,1
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-17,5.3,4.3,43.0,2,299.0,1.9,1,1
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-17,7.9,2.5,31.0,3,660.0,9.2,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-17,5.9,7.0,87.0,4,517.0,8.6,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-17,5.8,2.7,49.0,4,431.0,11.0,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-17,6.8,1.9,0.0,2,644.0,14.7,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-17,5.2,4.5,49.0,4,504.0,12.7,1,1
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-17,8.0,1.8,65.0,1,445.0,6.5,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-17,3.8,3.9,52.0,2,486.0,14.8,1,1
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-17,5.7,2.7,74.0,0,394.0,5.1,1,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-17,4.1,6.6,74.0,2,579.0,17.1,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-17,8.6,2.8,15.0,0,358.0,4.0,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-17,5.3,5.4,61.0,1,473.0,8.3,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-17,6.6,5.1,53.0,0,658.0,7.9,1,1
+FC-140,Oakwood Market,Oakwood,Market,2026-12-17,9.8,2.5,25.0,0,355.0,6.4,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-17,8.4,3.0,77.0,2,552.0,10.3,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-17,7.0,5.8,80.0,2,425.0,15.5,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-17,9.0,1.8,24.0,0,222.0,8.8,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-17,3.5,6.5,83.0,4,487.0,15.8,1,1
+FC-145,Central Public Library,Central,Public Library,2026-12-17,5.1,4.8,41.0,4,229.0,11.6,1,1
+FC-146,Central Market,Central,Market,2026-12-17,6.7,4.0,49.0,0,309.0,9.5,1,1
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-17,5.7,4.5,66.0,3,498.0,10.6,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-17,6.7,1.7,39.0,2,426.0,9.6,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-18,7.2,2.7,54.0,0,689.0,7.7,1,1
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-18,5.1,4.3,68.0,1,653.0,13.0,1,1
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-18,5.6,3.3,54.0,2,615.0,12.2,1,1
+FC-104,Lakeview Market,Lakeview,Market,2026-12-18,6.7,2.9,73.0,4,435.0,11.7,1,1
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-18,9.5,0.4,0.0,0,20.0,0.5,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-18,3.7,4.8,75.0,3,369.0,16.8,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-18,6.5,1.8,19.0,3,672.0,1.1,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-18,3.5,3.5,52.0,5,513.0,6.6,1,1
+FC-109,West End Public Library,West End,Public Library,2026-12-18,7.2,1.8,48.0,0,20.0,3.7,1,0
+FC-110,West End Market,West End,Market,2026-12-18,8.8,5.6,45.0,2,366.0,7.5,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-18,6.1,2.9,52.0,3,632.0,16.6,1,1
+FC-112,West End Community Park,West End,Community Park,2026-12-18,4.5,4.6,19.0,1,252.0,11.2,1,0
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-18,6.4,1.8,52.0,2,500.0,9.5,1,0
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-18,9.5,0.9,40.0,1,265.0,6.0,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-18,5.0,4.5,45.0,1,439.0,8.8,1,1
+FC-116,Riverside Market,Riverside,Market,2026-12-18,5.0,7.7,86.0,4,318.0,8.2,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-18,10.0,2.6,39.0,1,283.0,4.9,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-18,6.6,2.5,57.0,4,187.0,2.4,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-18,4.3,5.5,87.0,3,386.0,7.5,1,1
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-18,7.5,4.3,74.0,3,333.0,7.2,1,0
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-18,5.1,3.6,55.0,1,470.0,11.8,1,1
+FC-122,Northgate Market,Northgate,Market,2026-12-18,6.4,4.8,36.0,1,576.0,5.6,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-18,6.2,5.0,68.0,0,343.0,10.7,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-18,3.5,5.2,100.0,5,852.0,19.9,1,1
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-18,6.3,3.8,63.0,3,274.0,8.8,1,0
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-18,3.5,7.6,66.0,3,460.0,8.5,1,1
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-18,10.0,4.3,32.0,6,285.0,6.0,1,1
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-18,5.7,2.8,48.0,4,369.0,9.1,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-18,3.9,5.2,67.0,6,370.0,7.9,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-18,5.0,4.3,65.0,1,200.0,12.5,1,1
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-18,7.2,2.7,39.0,2,790.0,5.4,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-18,6.0,4.8,79.0,4,325.0,14.6,1,1
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-18,7.8,2.9,45.0,4,364.0,6.2,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-18,4.9,0.6,55.0,0,416.0,9.4,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-18,6.0,6.3,76.0,1,606.0,13.4,1,1
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-18,4.3,3.8,67.0,5,382.0,9.3,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-18,9.5,3.3,42.0,1,613.0,0.5,1,1
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-18,5.4,3.4,48.0,3,618.0,6.3,1,1
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-18,5.9,3.6,24.0,3,393.0,11.1,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-18,8.7,2.3,43.0,0,144.0,1.8,0,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-18,9.2,3.0,34.0,3,531.0,5.3,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-18,7.6,4.0,100.0,1,472.0,16.7,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-18,6.5,5.7,85.0,0,510.0,11.7,1,1
+FC-144,Central Health Centre,Central,Health Centre,2026-12-18,5.2,7.1,71.0,5,712.0,12.9,0,1
+FC-145,Central Public Library,Central,Public Library,2026-12-18,5.4,2.0,17.0,0,298.0,3.6,1,0
+FC-146,Central Market,Central,Market,2026-12-18,6.6,5.8,74.0,3,626.0,14.1,1,1
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-18,4.7,4.6,65.0,1,765.0,7.2,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-18,7.5,2.0,22.0,0,362.0,8.1,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-19,7.6,2.3,48.0,4,310.0,5.7,1,1
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-19,6.1,3.5,64.0,0,20.0,7.4,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-19,5.3,3.9,53.0,1,683.0,16.3,1,1
+FC-104,Lakeview Market,Lakeview,Market,2026-12-19,3.9,5.1,68.0,3,585.0,18.1,1,1
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-19,6.9,3.7,70.0,1,427.0,6.4,1,1
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-19,4.2,3.6,57.0,4,274.0,12.7,0,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-19,2.8,7.8,60.0,3,774.0,15.3,0,1
+FC-108,West End Health Centre,West End,Health Centre,2026-12-19,8.8,3.0,36.0,3,451.0,8.1,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-19,8.4,3.6,22.0,2,835.0,3.5,1,1
+FC-110,West End Market,West End,Market,2026-12-19,7.6,1.4,86.0,1,479.0,7.9,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-19,6.8,2.4,58.0,1,492.0,8.1,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-19,3.1,5.1,84.0,8,749.0,17.0,1,1
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-19,5.0,4.0,87.0,1,456.0,14.8,1,1
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-19,6.7,3.5,18.0,2,455.0,9.7,1,1
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-19,5.9,6.5,63.0,1,425.0,9.3,0,1
+FC-116,Riverside Market,Riverside,Market,2026-12-19,6.2,2.7,61.0,6,255.0,12.5,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-19,5.7,6.2,64.0,0,531.0,12.2,1,1
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-19,5.5,3.5,63.0,8,617.0,11.1,0,1
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-19,8.6,4.1,3.0,2,708.0,5.3,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-19,6.1,2.4,27.0,3,351.0,8.8,1,1
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-19,7.2,4.5,68.0,3,423.0,3.9,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-19,7.1,4.1,57.0,5,157.0,7.2,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-19,5.8,4.1,47.0,2,135.0,8.7,1,1
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-19,7.4,3.6,71.0,2,295.0,13.7,1,1
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-19,6.4,4.6,58.0,3,301.0,12.2,1,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-19,5.7,3.9,95.0,3,675.0,11.4,1,1
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-19,5.9,2.7,23.0,0,362.0,5.7,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-19,5.4,4.7,84.0,0,263.0,11.9,1,1
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-19,5.1,5.8,66.0,5,558.0,11.5,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-19,8.5,2.9,24.0,0,575.0,10.8,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-19,7.2,1.0,48.0,2,475.0,10.9,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-19,8.2,3.6,84.0,3,636.0,10.4,1,1
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-19,6.1,4.1,35.0,1,374.0,11.0,1,1
+FC-134,Greenfield Market,Greenfield,Market,2026-12-19,6.1,3.3,36.0,1,217.0,8.7,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-19,3.8,6.4,62.0,3,447.0,13.5,1,1
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-19,3.7,5.3,70.0,4,355.0,16.0,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-19,10.0,1.2,18.0,1,325.0,4.9,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-19,4.5,5.3,74.0,1,560.0,10.9,1,1
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-19,9.2,0.7,59.0,0,50.0,7.5,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-19,7.8,1.5,89.0,2,514.0,5.5,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-19,7.6,3.4,54.0,2,168.0,11.9,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-19,5.0,7.6,99.0,4,415.0,17.3,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-19,5.7,3.6,73.0,4,678.0,10.3,1,1
+FC-144,Central Health Centre,Central,Health Centre,2026-12-19,4.4,4.1,100.0,5,773.0,9.2,1,1
+FC-145,Central Public Library,Central,Public Library,2026-12-19,7.0,2.9,30.0,1,489.0,2.4,1,0
+FC-146,Central Market,Central,Market,2026-12-19,4.6,3.5,60.0,4,576.0,14.4,1,1
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-19,6.5,3.9,40.0,1,541.0,7.0,1,0
+FC-148,Central Community Park,Central,Community Park,2026-12-19,7.8,3.9,48.0,3,540.0,3.6,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-20,5.8,3.2,58.0,3,503.0,6.6,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-20,4.0,2.7,31.0,3,634.0,10.7,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-20,9.2,3.5,68.0,2,491.0,8.3,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-20,5.4,1.9,89.0,3,393.0,7.7,1,1
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-20,9.8,0.5,8.0,0,323.0,0.5,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-20,2.9,7.6,78.0,3,297.0,17.8,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-20,5.3,5.4,28.0,5,636.0,12.6,1,1
+FC-108,West End Health Centre,West End,Health Centre,2026-12-20,7.4,2.3,26.0,1,370.0,7.2,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-20,7.6,4.4,20.0,1,480.0,4.5,1,0
+FC-110,West End Market,West End,Market,2026-12-20,6.3,2.6,40.0,1,134.0,5.3,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-20,7.7,2.4,36.0,1,624.0,12.3,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-20,7.1,3.7,84.0,11,611.0,13.2,1,1
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-20,6.2,2.8,64.0,3,390.0,9.1,1,0
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-20,8.3,5.4,20.0,0,207.0,6.9,0,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-20,4.9,5.0,41.0,3,489.0,5.6,1,1
+FC-116,Riverside Market,Riverside,Market,2026-12-20,5.0,5.9,69.0,6,609.0,9.4,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-20,7.4,2.7,30.0,1,215.0,10.2,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-20,7.9,4.2,41.0,4,375.0,10.2,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-20,8.7,4.6,49.0,3,771.0,4.2,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-20,9.5,0.1,5.0,0,20.0,0.5,1,0
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-20,4.7,4.8,71.0,3,591.0,13.9,1,1
+FC-122,Northgate Market,Northgate,Market,2026-12-20,4.7,6.7,36.0,2,292.0,9.4,1,1
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-20,4.3,6.8,43.0,4,362.0,9.6,1,1
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-20,5.7,6.2,93.0,4,783.0,10.9,1,1
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-20,6.1,4.1,24.0,5,527.0,14.4,1,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-20,5.0,3.7,62.0,1,598.0,7.5,1,0
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-20,2.7,4.5,82.0,2,230.0,13.1,1,1
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-20,6.4,2.8,58.0,1,669.0,6.5,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-20,4.4,5.7,94.0,6,665.0,19.1,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-20,5.0,3.2,33.0,1,269.0,2.0,1,1
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-20,5.4,5.8,38.0,3,383.0,6.5,1,1
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-20,5.4,3.7,42.0,2,422.0,11.3,1,1
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-20,5.1,4.8,31.0,1,558.0,11.8,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-20,3.3,4.3,32.0,3,489.0,9.1,1,1
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-20,2.7,4.3,85.0,1,566.0,10.2,1,1
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-20,3.7,5.6,56.0,6,619.0,7.9,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-20,10.0,2.0,53.0,1,299.0,0.5,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-20,6.7,3.9,86.0,1,245.0,4.1,1,1
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-20,8.8,1.5,35.0,0,339.0,1.8,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-20,7.5,3.1,34.0,2,518.0,10.9,1,1
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-20,8.1,3.5,26.0,2,259.0,7.8,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-20,4.2,4.2,61.0,6,500.0,14.1,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-20,6.6,1.4,12.0,0,318.0,6.3,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-20,7.2,1.9,73.0,3,412.0,6.9,1,0
+FC-145,Central Public Library,Central,Public Library,2026-12-20,7.9,3.5,60.0,3,172.0,5.7,1,0
+FC-146,Central Market,Central,Market,2026-12-20,6.9,4.9,54.0,1,716.0,10.1,1,1
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-20,9.3,2.6,8.0,1,321.0,9.1,1,0
+FC-148,Central Community Park,Central,Community Park,2026-12-20,5.2,2.5,41.0,1,358.0,3.9,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-21,7.5,3.7,48.0,1,20.0,6.7,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-21,6.7,5.4,21.0,3,627.0,6.0,1,1
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-21,5.3,4.0,14.0,0,401.0,4.7,1,1
+FC-104,Lakeview Market,Lakeview,Market,2026-12-21,4.8,5.4,71.0,2,432.0,9.4,1,1
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-21,10.0,2.1,30.0,0,20.0,0.5,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-21,7.1,3.0,59.0,4,525.0,15.4,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-21,8.8,3.1,47.0,1,551.0,5.4,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-21,9.9,0.0,31.0,1,290.0,0.5,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-21,5.4,1.1,32.0,2,284.0,6.0,1,0
+FC-110,West End Market,West End,Market,2026-12-21,10.0,1.8,0.0,0,298.0,0.5,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-21,7.8,3.6,51.0,2,93.0,7.0,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-21,8.0,2.9,35.0,0,448.0,8.4,1,0
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-21,6.6,5.1,67.0,3,602.0,7.9,1,1
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-21,6.4,2.0,37.0,0,132.0,5.8,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-21,8.6,1.3,55.0,0,203.0,8.2,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-21,4.8,1.6,54.0,4,366.0,15.0,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-21,3.5,3.6,34.0,1,532.0,14.9,1,1
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-21,6.1,4.6,60.0,4,376.0,8.2,1,1
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-21,9.9,2.5,84.0,1,447.0,12.1,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-21,6.7,4.9,70.0,0,435.0,13.6,1,1
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-21,7.1,4.1,58.0,5,343.0,13.3,1,1
+FC-122,Northgate Market,Northgate,Market,2026-12-21,4.8,0.3,67.0,1,250.0,4.9,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-21,5.8,5.2,68.0,1,259.0,13.3,1,1
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-21,7.2,3.7,20.0,1,141.0,6.1,1,0
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-21,3.6,2.2,72.0,3,921.0,4.8,1,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-21,4.6,5.2,76.0,7,577.0,18.7,1,1
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-21,5.2,3.9,44.0,3,435.0,10.5,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-21,8.1,1.7,61.0,0,308.0,2.3,0,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-21,4.4,4.7,92.0,0,457.0,16.9,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-21,9.4,1.5,24.0,3,304.0,8.7,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-21,7.9,1.7,28.0,2,321.0,5.5,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-21,6.9,4.0,48.0,2,468.0,10.4,1,1
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-21,6.5,3.4,42.0,1,75.0,4.8,0,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-21,5.5,3.2,27.0,1,360.0,4.2,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-21,5.0,5.0,88.0,3,235.0,9.8,1,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-21,4.0,5.8,82.0,3,665.0,15.5,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-21,7.6,3.6,45.0,0,555.0,3.2,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-21,8.7,4.0,52.0,2,209.0,7.9,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-21,6.5,0.8,58.0,2,471.0,9.2,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-21,7.1,2.9,60.0,4,307.0,11.7,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-21,5.3,2.4,41.0,1,455.0,7.3,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-21,4.1,4.3,90.0,3,595.0,14.1,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-21,7.0,3.9,59.0,3,280.0,11.2,1,1
+FC-144,Central Health Centre,Central,Health Centre,2026-12-21,3.8,6.2,77.0,0,777.0,11.7,1,1
+FC-145,Central Public Library,Central,Public Library,2026-12-21,9.0,1.2,35.0,0,781.0,8.8,1,0
+FC-146,Central Market,Central,Market,2026-12-21,6.1,3.1,29.0,5,20.0,3.6,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-21,6.6,6.3,49.0,2,313.0,16.8,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-21,8.4,3.8,39.0,1,400.0,7.9,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-22,7.3,3.8,41.0,1,157.0,8.7,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-22,4.7,4.3,39.0,3,102.0,8.4,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-22,9.5,5.3,60.0,1,502.0,2.4,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-22,6.5,4.9,65.0,1,681.0,8.7,1,1
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-22,9.4,0.6,10.0,0,20.0,0.5,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-22,8.3,3.3,49.0,4,705.0,11.1,1,0
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-22,7.0,6.3,51.0,2,713.0,9.6,1,1
+FC-108,West End Health Centre,West End,Health Centre,2026-12-22,6.5,2.5,47.0,0,584.0,0.6,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-22,9.1,0.9,48.0,1,378.0,7.8,1,0
+FC-110,West End Market,West End,Market,2026-12-22,6.0,2.7,47.0,0,492.0,1.4,0,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-22,7.5,4.1,36.0,2,598.0,2.4,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-22,6.4,3.4,43.0,3,453.0,8.9,1,1
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-22,7.9,5.2,83.0,3,560.0,10.2,1,1
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-22,9.2,2.5,68.0,0,458.0,4.6,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-22,6.9,1.2,37.0,1,351.0,1.2,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-22,2.9,7.8,79.0,3,591.0,14.3,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-22,7.2,4.2,57.0,2,457.0,15.0,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-22,6.6,1.9,31.0,2,293.0,5.8,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-22,6.2,4.1,52.0,0,352.0,2.0,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-22,7.0,1.5,15.0,2,107.0,5.4,1,0
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-22,7.2,5.5,49.0,2,247.0,5.4,0,0
+FC-122,Northgate Market,Northgate,Market,2026-12-22,5.7,6.8,25.0,0,20.0,5.6,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-22,9.1,1.0,25.0,0,276.0,6.3,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-22,7.6,3.0,10.0,1,447.0,2.5,0,0
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-22,4.0,7.6,65.0,2,510.0,8.8,0,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-22,7.2,4.4,73.0,6,769.0,11.8,0,1
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-22,6.7,0.3,19.0,0,682.0,3.3,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-22,8.4,2.4,47.0,4,684.0,7.8,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-22,3.2,7.3,100.0,6,527.0,14.8,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-22,7.9,6.1,26.0,2,554.0,5.9,1,0
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-22,6.0,3.9,52.0,2,617.0,4.2,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-22,8.3,1.6,0.0,1,283.0,7.1,1,0
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-22,7.6,1.5,26.0,0,355.0,8.7,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-22,4.8,4.6,36.0,2,368.0,0.7,1,1
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-22,6.9,2.5,49.0,4,285.0,13.6,1,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-22,4.4,7.6,45.0,3,520.0,9.1,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-22,10.0,4.1,46.0,3,595.0,4.2,0,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-22,7.1,4.1,65.0,2,511.0,9.5,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-22,5.2,2.2,45.0,3,346.0,9.5,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-22,10.0,1.4,61.0,2,506.0,9.9,0,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-22,5.2,3.0,32.0,0,404.0,6.6,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-22,5.4,5.3,64.0,1,669.0,10.9,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-22,8.6,0.0,30.0,0,398.0,3.1,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-22,8.1,0.8,38.0,0,36.0,2.1,1,0
+FC-145,Central Public Library,Central,Public Library,2026-12-22,7.9,1.0,20.0,0,268.0,0.5,1,0
+FC-146,Central Market,Central,Market,2026-12-22,8.8,2.0,58.0,2,239.0,7.8,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-22,5.8,4.1,82.0,2,752.0,4.7,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-22,7.0,3.1,44.0,1,190.0,8.4,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-23,5.4,1.2,31.0,4,190.0,5.8,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-23,7.7,1.5,16.0,0,358.0,5.6,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-23,7.0,2.9,45.0,1,356.0,6.6,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-23,6.8,4.2,16.0,2,328.0,10.2,1,0
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-23,9.4,2.5,25.0,0,479.0,3.9,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-23,6.4,4.0,63.0,2,591.0,9.3,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-23,8.3,2.1,45.0,0,534.0,7.8,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-23,8.8,3.5,46.0,2,523.0,12.7,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-23,8.1,4.2,17.0,1,246.0,8.4,1,0
+FC-110,West End Market,West End,Market,2026-12-23,7.8,2.9,19.0,0,55.0,7.9,1,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-23,5.4,3.2,65.0,3,501.0,2.4,1,1
+FC-112,West End Community Park,West End,Community Park,2026-12-23,4.7,4.3,62.0,3,712.0,7.1,1,1
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-23,6.4,2.6,60.0,3,463.0,7.7,1,1
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-23,6.8,4.0,9.0,1,457.0,4.6,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-23,9.1,4.2,61.0,1,101.0,7.3,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-23,6.4,4.2,65.0,0,349.0,16.4,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-23,8.5,1.9,39.0,1,151.0,3.2,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-23,7.9,0.0,0.0,1,542.0,0.5,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-23,7.4,3.9,9.0,2,182.0,8.7,1,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-23,6.0,1.4,52.0,0,259.0,8.1,1,0
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-23,9.5,2.9,41.0,0,141.0,4.3,1,0
+FC-122,Northgate Market,Northgate,Market,2026-12-23,7.1,1.0,46.0,1,211.0,4.5,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-23,5.9,4.6,51.0,0,342.0,10.4,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-23,9.8,5.6,41.0,6,448.0,5.2,1,1
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-23,8.5,2.6,63.0,5,363.0,0.5,1,0
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-23,8.3,0.0,36.0,0,327.0,8.5,1,0
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-23,5.8,2.0,33.0,0,365.0,11.0,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-23,10.0,1.0,12.0,0,162.0,1.1,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-23,5.5,3.7,66.0,0,385.0,12.4,1,0
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-23,8.5,4.0,47.0,1,398.0,4.1,1,1
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-23,9.4,2.7,40.0,1,20.0,4.2,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-23,6.3,0.6,65.0,2,499.0,11.3,1,1
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-23,9.5,2.6,28.0,0,20.0,5.1,0,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-23,5.4,3.8,67.0,0,402.0,10.0,1,1
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-23,6.2,5.1,48.0,0,425.0,8.5,1,0
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-23,6.1,3.5,62.0,3,37.0,10.7,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-23,7.9,1.5,7.0,0,116.0,9.7,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-23,7.3,1.6,20.0,2,475.0,3.0,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-23,7.5,2.5,39.0,0,201.0,5.0,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-23,5.5,1.3,66.0,3,515.0,3.3,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-23,7.0,2.3,18.0,1,416.0,2.0,1,0
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-23,6.2,3.4,80.0,4,480.0,7.4,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-23,6.5,1.6,41.0,2,396.0,6.3,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-23,6.4,4.9,37.0,2,368.0,7.1,1,0
+FC-145,Central Public Library,Central,Public Library,2026-12-23,7.5,4.0,31.0,4,406.0,7.0,1,0
+FC-146,Central Market,Central,Market,2026-12-23,10.0,4.5,31.0,2,266.0,3.9,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-23,10.0,1.8,5.0,0,120.0,1.1,0,0
+FC-148,Central Community Park,Central,Community Park,2026-12-23,5.6,2.6,65.0,1,194.0,9.9,1,0
+FC-101,Lakeview Transit Hub,Lakeview,Transit Hub,2026-12-24,6.8,1.8,44.0,2,193.0,7.5,1,0
+FC-102,Lakeview Health Centre,Lakeview,Health Centre,2026-12-24,8.6,2.2,19.0,2,451.0,9.9,1,0
+FC-103,Lakeview Public Library,Lakeview,Public Library,2026-12-24,9.1,3.3,41.0,1,541.0,3.0,1,0
+FC-104,Lakeview Market,Lakeview,Market,2026-12-24,6.6,6.6,58.0,3,310.0,10.5,1,1
+FC-105,Lakeview Sports Hall,Lakeview,Sports Hall,2026-12-24,7.6,0.8,6.0,0,158.0,2.2,1,0
+FC-106,Lakeview Community Park,Lakeview,Community Park,2026-12-24,6.9,5.2,62.0,3,525.0,7.4,1,1
+FC-107,West End Transit Hub,West End,Transit Hub,2026-12-24,8.5,1.9,48.0,0,432.0,4.2,1,0
+FC-108,West End Health Centre,West End,Health Centre,2026-12-24,5.4,1.8,43.0,0,475.0,6.3,1,0
+FC-109,West End Public Library,West End,Public Library,2026-12-24,8.0,1.4,0.0,0,261.0,4.7,1,0
+FC-110,West End Market,West End,Market,2026-12-24,9.3,1.3,33.0,0,456.0,1.8,0,0
+FC-111,West End Sports Hall,West End,Sports Hall,2026-12-24,5.5,1.7,50.0,2,399.0,5.1,1,0
+FC-112,West End Community Park,West End,Community Park,2026-12-24,4.7,3.3,74.0,5,442.0,9.7,1,1
+FC-113,Riverside Transit Hub,Riverside,Transit Hub,2026-12-24,8.1,3.3,34.0,0,543.0,4.4,1,0
+FC-114,Riverside Health Centre,Riverside,Health Centre,2026-12-24,8.7,2.2,29.0,0,591.0,7.1,1,0
+FC-115,Riverside Public Library,Riverside,Public Library,2026-12-24,9.1,2.5,27.0,0,676.0,1.6,1,0
+FC-116,Riverside Market,Riverside,Market,2026-12-24,5.0,6.2,77.0,4,346.0,11.6,1,1
+FC-117,Riverside Sports Hall,Riverside,Sports Hall,2026-12-24,6.4,0.9,21.0,3,220.0,7.8,1,0
+FC-118,Riverside Community Park,Riverside,Community Park,2026-12-24,7.7,2.0,56.0,2,472.0,5.9,1,0
+FC-119,Northgate Transit Hub,Northgate,Transit Hub,2026-12-24,9.0,0.0,2.0,1,325.0,3.0,0,0
+FC-120,Northgate Health Centre,Northgate,Health Centre,2026-12-24,6.2,4.0,36.0,2,505.0,10.2,1,0
+FC-121,Northgate Public Library,Northgate,Public Library,2026-12-24,4.4,3.9,91.0,3,217.0,14.1,1,1
+FC-122,Northgate Market,Northgate,Market,2026-12-24,7.4,4.1,48.0,0,479.0,11.8,1,0
+FC-123,Northgate Sports Hall,Northgate,Sports Hall,2026-12-24,10.0,3.2,40.0,0,20.0,9.0,1,0
+FC-124,Northgate Community Park,Northgate,Community Park,2026-12-24,7.5,1.8,65.0,1,246.0,8.0,1,0
+FC-125,Hillcrest Transit Hub,Hillcrest,Transit Hub,2026-12-24,3.5,4.5,63.0,4,501.0,10.3,1,1
+FC-126,Hillcrest Health Centre,Hillcrest,Health Centre,2026-12-24,9.0,1.6,34.0,0,357.0,8.9,1,1
+FC-127,Hillcrest Public Library,Hillcrest,Public Library,2026-12-24,6.9,1.3,19.0,0,499.0,3.4,1,0
+FC-128,Hillcrest Market,Hillcrest,Market,2026-12-24,7.1,2.4,53.0,2,493.0,0.9,1,0
+FC-129,Hillcrest Sports Hall,Hillcrest,Sports Hall,2026-12-24,4.2,6.4,60.0,7,433.0,13.6,1,1
+FC-130,Hillcrest Community Park,Hillcrest,Community Park,2026-12-24,6.9,3.4,57.0,2,475.0,6.6,1,1
+FC-131,Greenfield Transit Hub,Greenfield,Transit Hub,2026-12-24,5.0,2.1,37.0,2,703.0,4.2,1,0
+FC-132,Greenfield Health Centre,Greenfield,Health Centre,2026-12-24,6.2,4.2,77.0,0,582.0,8.4,1,1
+FC-133,Greenfield Public Library,Greenfield,Public Library,2026-12-24,7.8,2.8,34.0,0,430.0,6.6,1,0
+FC-134,Greenfield Market,Greenfield,Market,2026-12-24,9.4,2.8,49.0,2,221.0,7.2,1,0
+FC-135,Greenfield Sports Hall,Greenfield,Sports Hall,2026-12-24,3.4,7.3,87.0,5,602.0,21.0,1,1
+FC-136,Greenfield Community Park,Greenfield,Community Park,2026-12-24,6.9,4.7,42.0,1,679.0,7.0,1,1
+FC-137,Oakwood Transit Hub,Oakwood,Transit Hub,2026-12-24,6.5,4.1,53.0,1,505.0,8.2,1,0
+FC-138,Oakwood Health Centre,Oakwood,Health Centre,2026-12-24,8.6,2.9,58.0,1,427.0,12.8,1,0
+FC-139,Oakwood Public Library,Oakwood,Public Library,2026-12-24,7.4,2.3,52.0,0,182.0,0.5,1,0
+FC-140,Oakwood Market,Oakwood,Market,2026-12-24,6.7,1.8,55.0,1,400.0,8.5,1,0
+FC-141,Oakwood Sports Hall,Oakwood,Sports Hall,2026-12-24,7.3,5.5,100.0,6,231.0,10.9,1,1
+FC-142,Oakwood Community Park,Oakwood,Community Park,2026-12-24,3.8,5.8,70.0,5,201.0,7.1,1,1
+FC-143,Central Transit Hub,Central,Transit Hub,2026-12-24,6.4,2.8,33.0,1,347.0,7.2,1,0
+FC-144,Central Health Centre,Central,Health Centre,2026-12-24,4.8,5.9,84.0,5,620.0,8.4,1,1
+FC-145,Central Public Library,Central,Public Library,2026-12-24,9.8,0.6,0.0,0,85.0,0.5,1,0
+FC-146,Central Market,Central,Market,2026-12-24,5.7,4.2,66.0,0,460.0,9.6,1,0
+FC-147,Central Sports Hall,Central,Sports Hall,2026-12-24,6.3,4.0,29.0,1,367.0,6.4,1,1
+FC-148,Central Community Park,Central,Community Park,2026-12-24,9.4,2.2,61.0,1,504.0,5.9,1,0

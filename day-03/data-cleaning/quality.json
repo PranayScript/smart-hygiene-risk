@@ -1,0 +1,28 @@
+{
+  "raw_rows": 4334,
+  "duplicates": 14,
+  "missing": {
+    "cleanliness_score": 16,
+    "odor_score": 16,
+    "waste_level": 16,
+    "complaints": 0,
+    "footfall": 0,
+    "hours_since_cleaning": 16
+  },
+  "invalid": {
+    "cleanliness_score": 0,
+    "odor_score": 0,
+    "waste_level": 3,
+    "complaints": 0,
+    "footfall": 2,
+    "hours_since_cleaning": 0
+  },
+  "iqr_outliers": {
+    "cleanliness_score": 13,
+    "odor_score": 16,
+    "waste_level": 0,
+    "complaints": 17,
+    "footfall": 8,
+    "hours_since_cleaning": 8
+  }
+}

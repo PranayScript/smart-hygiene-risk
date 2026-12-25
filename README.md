@@ -8,7 +8,7 @@ This repository follows the ten-day intern assessment. Day 10 uses the **AI/ML t
 
 1. Extract the entire ZIP to a short path. Open the folder containing day-01 through day-10.
 2. For the final project, install Python 3.12. On Windows double-click [Start-Demo.cmd](day-10/final-project/Start-Demo.cmd), wait for Uvicorn and open [the dashboard](http://127.0.0.1:8000). Keep the command window open.
-3. Read [the deployment guide](day-10/final-project/DEPLOYMENT.md) to publish the dashboard and API together. The earlier assignments run independently of the hosted app. You can skip Node.js, Laravel and PostgreSQL when setting up Day 10.
+3. Read [the PDF guide](Deployment-Guide.pdf) or [the deployment guide](day-10/final-project/DEPLOYMENT.md) to publish the dashboard and API together. The earlier assignments run independently of the hosted app. You can skip Node.js, Laravel and PostgreSQL when setting up Day 10.
 4. For a walkthrough, use the [project README](day-10/final-project/README.md), [presentation script](day-10/final-project/PRESENTATION.md) and [file tree](TREE.md). The [verification checklist](TESTING.md) covers the main flows.
 
 ## Daily work

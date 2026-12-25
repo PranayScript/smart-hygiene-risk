@@ -89,6 +89,8 @@ If origin already exists, inspect `git remote -v` and use the existing correct U
 - Expect HTTP 200 with score 98.2 and risk High. Set waste_level to 130 and expect HTTP 422. The dashboard's History only records submissions made in the dashboard.
 - Test 9, 1, 15, 0, 140 and 1 in the form. The result is 0.3% Low. Save your dashboard and /docs links for the presentation.
 
+You can also run `python verify_live.py` from final-project to check a running local server. For a deployed service open PowerShell in final-project and run `py -3.12 verify_live.py (Read-Host "Paste your Render HTTPS address")`. It checks health, both sample predictions and the invalid-input response.
+
 ## 5. Updates and troubleshooting
 
 After changing code, use `git status`, stage only intended files, commit and push to main. With auto-deploy enabled, changes under the configured root trigger a new build. Watch the deploy logs and repeat the checks.
